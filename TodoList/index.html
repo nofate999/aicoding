@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List 应用</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>我的待办事项</h1>
+        </header>
+        
+        <main>
+            <!-- 任务输入区域 -->
+            <div class="task-input">
+                <input type="text" id="taskInput" placeholder="添加新任务..." autofocus>
+                <button id="addTaskBtn">添加任务</button>
+            </div>
+            
+            <!-- 任务列表 -->
+            <div class="task-list" id="taskList">
+                <!-- 任务项将通过JavaScript动态生成 -->
+                <div class="task-item">
+                    <input type="checkbox" class="task-checkbox">
+                    <span class="task-text">示例任务 - 点击复选框标记完成</span>
+                    <button class="delete-btn">删除</button>
+                </div>
+            </div>
+            
+            <!-- 统计和筛选区域 -->
+            <div class="stats">
+                <span id="taskCount">待办任务: 1</span>
+                <div class="filters">
+                    <button class="filter-btn active" data-filter="all">全部</button>
+                    <button class="filter-btn" data-filter="active">未完成</button>
+                    <button class="filter-btn" data-filter="completed">已完成</button>
+                </div>
+                <button id="clearCompleted">清除已完成</button>
+            </div>
+        </main>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
